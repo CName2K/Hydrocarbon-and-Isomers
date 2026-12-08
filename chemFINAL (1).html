@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hydrocarbons and Isomers</title>
+<meta name="claude:search" content="A modern study page about simple hydrocarbons and isomers. Pick ethane, ethene, ethyne, cis-2-butene or trans-2-butene to see a molecule drawing, formulas, physical data, reactivity and uses. Includes combustion, chain length and a cis-trans comparison. Navy, marigold and cream flat design with wavy sections.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--navy:#1f3b60;--navy2:#162c4b;--gold:#ffc24f;--cream:#f5ead8;
+--bg:#f5ead8;--ink:#1f3b60;--card:#fffaf1;--line:#d9cbb0;--mute:#4a6283}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#132844;--ink:#f5ead8;--card:#1b3557;--line:#35557f;--mute:#b9c6da}}
+:root[data-theme="dark"]{--bg:#132844;--ink:#f5ead8;--card:#1b3557;--line:#35557f;--mute:#b9c6da}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 Outfit,system-ui,sans-serif}
+h1,h2,h3{margin:0;font-weight:300;line-height:1.1}
+b,strong{font-weight:700}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+/* hero */
+.hero{background:var(--navy);color:var(--cream);position:relative;overflow:hidden;padding-bottom:70px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:20px;padding-bottom:10px;max-width:1000px;margin:0 auto;padding-left:20px;padding-right:20px;position:relative;z-index:2}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.04em;text-decoration:none}
+.bar nav{display:flex;gap:22px;font-size:.95rem}
+.bar nav a{text-decoration:none;opacity:.85}.bar nav a:hover{opacity:1;color:var(--gold)}
+.hero .wrap{text-align:center;position:relative;z-index:2;padding-top:30px}
+.logo-t{font-family:"Archivo Black",Outfit,system-ui,sans-serif;font-weight:400;text-transform:uppercase;margin:0 auto 24px;max-width:640px;line-height:.95;letter-spacing:.02em;filter:drop-shadow(.05em .06em 0 #6080c8)}
+.logo-t span{display:block;background:linear-gradient(180deg,#ffde5a,#f59650);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding:.04em .06em}
+.l1{font-size:clamp(3.2rem,15vw,6.4rem)}
+.l2{font-size:clamp(1.4rem,6vw,2.4rem);text-transform:lowercase;margin:.1em 0}
+.l3{font-size:clamp(1.55rem,7.4vw,3.2rem)}
+.hero p{max-width:52ch;margin:0 auto 26px;font-weight:300;font-size:1.15rem}
+.pill{display:inline-block;font:600 .95rem Outfit,sans-serif;text-decoration:none;padding:12px 24px;border-radius:999px;background:var(--gold);color:var(--navy);border:2px solid var(--gold);cursor:pointer}
+.pill.ghost{background:transparent;color:var(--cream);border-color:var(--cream)}
+.pill:hover{transform:translateY(-1px)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.float{position:absolute;z-index:1;background:var(--cream);border-radius:90px 90px 14px 14px;width:170px;padding:14px 8px 8px;display:none}
+.float svg{width:100%;height:auto;display:block;background:var(--navy);border-radius:80px 80px 8px 8px}
+.float.l{left:3%;top:150px}.float.r{right:3%;top:230px}
+.bub{position:absolute;top:-16px;right:-14px;background:var(--gold);color:var(--navy);font-weight:700;border-radius:10px;padding:2px 10px;font-size:.95rem}
+@media (min-width:1080px){.float{display:block}}
+.wave{display:block;width:100%;height:auto;position:absolute;left:0;bottom:-1px}
+.waveb{display:block;width:100%;height:60px;margin-bottom:-1px}
+/* sections */
+section.s{padding:56px 0 70px}
+h2.t{font-size:clamp(1.9rem,5vw,2.8rem);margin-bottom:12px}
+.lead{max-width:56ch;color:var(--mute);margin:0 0 26px;font-weight:300}
+.rule{width:90px;height:6px;border-radius:3px;background:var(--gold);margin:16px 0 20px}
+#nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+#nav button{font:600 .98rem Outfit,sans-serif;padding:10px 18px;border-radius:999px;border:2px solid var(--navy);background:transparent;color:var(--ink);cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #nav button{border-color:var(--cream)}}
+#nav button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.card{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 14px 40px rgba(31,59,96,.14)}
+.top{background:var(--navy);color:var(--cream);display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:10px;padding:26px 28px}
+.top h3{font-size:clamp(2rem,6vw,3rem);font-weight:700}
+.tag{display:inline-block;margin-top:10px;padding:4px 14px;border-radius:999px;background:var(--gold);color:var(--navy);font-weight:600;font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{border:1px solid rgba(245,234,216,.45);border-radius:10px;padding:3px 12px;font-size:.95rem}
+.top svg{width:100%;height:auto;max-height:230px}
+.body{padding:10px 28px 28px}
+.body h4{font-size:1.1rem;font-weight:700;margin:24px 0 6px;display:flex;align-items:center;gap:10px}
+.body h4:before{content:"";width:18px;height:6px;border-radius:3px;background:var(--gold)}
+dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:0 24px}
+dt,dd{padding:7px 0;border-bottom:1px solid var(--line);margin:0}
+dt{font-weight:600}
+ul{margin:0;padding-left:20px}li{margin:3px 0}
+.link{background:var(--navy);color:var(--cream);border-radius:16px;padding:16px 20px;margin-top:24px}
+.link b{color:var(--gold);display:block;margin-bottom:4px}
+.gold{background:var(--gold);color:var(--navy);position:relative}
+.gold h2.t,.gold .lead{color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.grid div{background:var(--navy);color:var(--cream);border-radius:20px;padding:20px 22px}
+.grid h3{font-size:1.25rem;font-weight:700;color:var(--gold);margin-bottom:6px}
+.grid p{margin:0;font-weight:300}
+.scroll{overflow-x:auto;border-radius:18px;background:var(--card);box-shadow:0 10px 30px rgba(31,59,96,.12)}
+.cmp{width:100%;border-collapse:collapse;min-width:520px}
+.cmp th,.cmp td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line)}
+.cmp th{background:var(--navy);color:var(--gold)}
+.cmp tr:last-child td{border-bottom:0}
+footer{background:var(--navy);color:var(--cream);padding:40px 0 50px;font-weight:300}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media (max-width:640px){.top{grid-template-columns:1fr}dl{grid-template-columns:1fr}dt{border-bottom:0;padding-bottom:0}.bar nav{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pill:hover{transform:none}}
+@media print{.bar nav,#nav{display:none}}
+.wv{fill:var(--bg)}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="bar"><a class="logo" href="#top" id="top"><svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><line x1="9" y1="14" x2="25" y2="14" stroke="#f5ead8" stroke-width="3"/><circle cx="8" cy="14" r="8" fill="#ffc24f"/><circle cx="26" cy="14" r="8" fill="#f5ead8"/></svg>Hydrocarbons</a>
+<nav><a href="#compounds">Compounds</a><a href="#ideas">Key ideas</a><a href="#isomers">Cis-trans</a></nav></div>
+<div class="float l" aria-hidden="true"><span class="bub">C=C</span><svg id="fl" viewBox="-110 -80 220 160"></svg></div>
+<div class="float r" aria-hidden="true"><span class="bub">C≡C</span><svg id="fr" viewBox="-110 -80 220 160"></svg></div>
+<div class="wrap">
+<h1 class="logo-t"><span class="l1">Isomers</span><span class="l2">and</span><span class="l3">Hydrocarbons</span></h1>
+<p>Five molecules built from only carbon and hydrogen. See how the type of bond sets the shape, the reactivity and the uses.</p>
+<a class="pill" href="#compounds">Explore the compounds</a> <a class="pill ghost" href="#isomers">Compare cis and trans</a>
+</div>
+<svg class="wave" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C200 85 400 0 640 28 C860 55 1000 70 1200 20 L1200 70 L0 70Z" fill="#f5ead8" class="wv"/></svg>
+</header>
+
+<section class="s" id="compounds"><div class="wrap">
+<h2 class="t">Five compounds, <b>one</b> family</h2>
+<div class="rule"></div>
+<p class="lead">Choose a molecule to see its structure and data.</p>
+<div id="nav" role="group" aria-label="Compounds"></div>
+<article id="card" class="card" aria-live="polite"></article>
+</div></section>
+
+<svg class="waveb" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="background:var(--bg)"><path d="M0 30 C250 70 450 0 700 30 C900 55 1050 55 1200 15 L1200 60 L0 60Z" fill="#ffc24f"/></svg>
+<section class="s gold" id="ideas"><div class="wrap">
+<h2 class="t">Four ideas that <b>connect</b> them</h2>
+<div class="rule" style="background:var(--navy)"></div>
+<div class="grid">
+<div><h3>Classification and bonding</h3><p>Ethane is an alkane with a carbon-carbon single bond. Ethene is an alkene with a double bond. Ethyne is an alkyne with a triple bond. These bonding differences set their classification and help explain their structures and properties.</p></div>
+<div><h3>Organic and inorganic</h3><p>Ethane, ethene and ethyne are organic compounds made only of carbon and hydrogen. They have covalent bonds and are generally nonpolar. Many inorganic compounds, such as ionic salts, contain charged particles and may dissolve readily in water.</p></div>
+<div><h3>Chain-length trend</h3><p>In a homologous series, longer carbon chains generally mean stronger intermolecular forces, higher boiling point and higher viscosity. Longer-chain hydrocarbons are usually less volatile.</p></div>
+<div><h3>Combustion</h3><p>Hydrocarbons are combustible. With enough oxygen, complete combustion gives carbon dioxide and water. With limited oxygen, incomplete combustion may produce carbon monoxide and soot.</p></div>
+</div></div></section>
+<svg class="waveb" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="background:#ffc24f"><path d="M0 20 C200 60 450 5 700 30 C950 55 1050 50 1200 25 L1200 60 L0 60Z" fill="var(--bg)"/></svg>
+
+<section class="s" id="isomers"><div class="wrap">
+<h2 class="t">Cis-trans <b>isomerism</b></h2>
+<div class="rule"></div>
+<p class="lead">Cis-2-butene and trans-2-butene share the formula C₄H₈ and the same atom connectivity. They differ in how their groups are arranged around the carbon-carbon double bond. Rotation around the double bond is restricted, so these geometric isomers can exist.</p>
+<div class="scroll"><table class="cmp">
+<tr><th></th><th>Cis-2-butene</th><th>Trans-2-butene</th></tr>
+<tr><td>CH₃ groups</td><td>Same side</td><td>Opposite sides</td></tr>
+<tr><td>Polarity</td><td>Slightly polar</td><td>Nonpolar</td></tr>
+<tr><td>Boiling point</td><td>Higher (about 3.7 °C)</td><td>Lower (about 0.9 °C)</td></tr>
+<tr><td>Melting point</td><td>Lower (about −138.9 °C)</td><td>Higher (about −105.5 °C)</td></tr>
+</table></div>
+</div></section>
+<footer><div class="wrap"><span><b>Hydrocarbons and Isomers</b></span><span>Ethane · ethene · ethyne · cis-2-butene · trans-2-butene</span></div></footer>
+<script>
+var gasRow=["Colorless gas at room temperature","Low in the gaseous state"];
+var C=[
+{n:"Ethane",t:"Alkane • Saturated hydrocarbon",f:"C₂H₆",s:"CH₃–CH₃",iu:"Ethane",
+p:[["Appearance",gasRow[0]],["Bonding","Covalent; one carbon-carbon single bond"],["Polarity","Nonpolar"],["Water solubility","Very slightly soluble; about 60 mg/L at 25 °C"],["Boiling point","−88.6 °C"],["Melting point","About −183 °C"],["Density","About 1.36 g/L at 0 °C and 1 atm"],["Viscosity",gasRow[1]]],
+fl:"Highly flammable",re:"Relatively unreactive under ordinary conditions; undergoes combustion and substitution reactions under suitable conditions",
+sm:"Complete combustion produces carbon dioxide and water. Incomplete combustion may produce carbon monoxide and soot.",
+u:["Raw material for producing ethene, which is used to make plastics","Fuel in some industrial applications"],
+k:"Ethane has only single bonds, so it is saturated. Its small, nonpolar molecules have weak intermolecular attractions, giving a low boiling point."},
+{n:"Ethene",t:"Alkene • Unsaturated hydrocarbon",f:"C₂H₄",s:"CH₂=CH₂",iu:"Ethene (common name: ethylene)",
+p:[["Appearance",gasRow[0]],["Bonding","Covalent; one carbon-carbon double bond"],["Polarity","Nonpolar"],["Water solubility","Very slightly soluble; about 131 mg/L at 25 °C and 1 atm partial pressure"],["Boiling point","−103.7 °C"],["Melting point","About −169.4 °C"],["Density","About 1.26 g/L at 0 °C and 1 atm"],["Viscosity",gasRow[1]]],
+fl:"Highly flammable",re:"Undergoes addition reactions because of its carbon-carbon double bond; can also polymerize",
+sm:"Complete combustion produces carbon dioxide and water. Incomplete combustion may produce carbon monoxide and soot.",
+u:["Makes polyethylene, a widely used plastic in packaging and containers","Used to produce other industrial chemicals, including ethylene oxide","Plant hormone that helps regulate fruit ripening"],
+k:"Ethene is unsaturated because of its carbon-carbon double bond. This bond allows addition and polymerization reactions, making it an important raw material for plastics."},
+{n:"Ethyne",t:"Alkyne • Unsaturated hydrocarbon",f:"C₂H₂",s:"HC≡CH",iu:"Ethyne (common name: acetylene)",
+p:[["Appearance",gasRow[0]],["Bonding","Covalent; one carbon-carbon triple bond"],["Polarity","Nonpolar"],["Water solubility","Slightly soluble; about 1,200 mg/L at 25 °C"],["Phase change","Sublimes at about −84 °C at 1 atm"],["Melting point","About −80.8 °C at its triple-point pressure; it does not melt at ordinary atmospheric pressure"],["Density","About 1.17 g/L at 0 °C and 1 atm"],["Viscosity",gasRow[1]]],
+fl:"Extremely flammable",re:"Undergoes addition reactions because of its carbon-carbon triple bond",
+sm:"Burns with a luminous, often sooty flame in air. Complete combustion with enough oxygen produces carbon dioxide and water; incomplete combustion may produce carbon monoxide and soot.",
+u:["Oxyacetylene welding and metal cutting, because it burns with oxygen to give a very hot flame","Raw material in certain chemical manufacturing processes"],
+k:"Ethyne is unsaturated because of its carbon-carbon triple bond. Burned with oxygen, it makes a very hot flame used in metalworking."},
+{n:"Cis-2-butene",t:"Alkene • Geometric isomer",f:"C₄H₈",s:"CH₃–CH=CH–CH₃",iu:"(Z)-but-2-ene",x:"The two CH₃ groups are on the same side of the carbon-carbon double bond.",
+p:[["Appearance",gasRow[0]],["Bonding","Covalent; one carbon-carbon double bond"],["Polarity","Slightly polar"],["Water solubility","Very slightly soluble; about 658 mg/L at 25 °C"],["Boiling point","About 3.7 °C"],["Melting point","About −138.9 °C"],["Density","About 2.59 g/L at 0 °C and 1 atm"],["Viscosity",gasRow[1]]],
+fl:"Highly flammable",re:"Undergoes addition reactions because of its carbon-carbon double bond",
+sm:"Complete combustion produces carbon dioxide and water. Incomplete combustion may produce carbon monoxide and soot.",
+u:["Chemical intermediate in making other substances","Industrial chemical processes and fuel-related applications"],
+k:"Cis-2-butene has a small molecular dipole because its bond dipoles do not completely cancel. This contributes to a higher boiling point than trans-2-butene."},
+{n:"Trans-2-butene",t:"Alkene • Geometric isomer",f:"C₄H₈",s:"CH₃–CH=CH–CH₃",iu:"(E)-but-2-ene",x:"The two CH₃ groups are on opposite sides of the carbon-carbon double bond.",
+p:[["Appearance",gasRow[0]],["Bonding","Covalent; one carbon-carbon double bond"],["Polarity","Nonpolar"],["Water solubility","Very slightly soluble; about 511 mg/L at 25 °C"],["Boiling point","About 0.9 °C"],["Melting point","About −105.5 °C"],["Density","About 2.59 g/L at 0 °C and 1 atm"],["Viscosity",gasRow[1]]],
+fl:"Highly flammable",re:"Undergoes addition reactions because of its carbon-carbon double bond",
+sm:"Complete combustion produces carbon dioxide and water. Incomplete combustion may produce carbon monoxide and soot.",
+u:["Chemical intermediate in making other substances","Industrial chemical processes and fuel-related applications"],
+k:"Trans-2-butene is nonpolar because its bond dipoles cancel in a symmetrical structure. That symmetry lets molecules pack efficiently in the solid, giving a higher melting point than cis-2-butene."}
+];
+
+var NS="http://www.w3.org/2000/svg";
+function H(c,a,l){l=l||52;return{x:c.x+l*Math.cos(a*Math.PI/180),y:c.y+l*Math.sin(a*Math.PI/180),t:"H"}}
+function mk(cs,hs,bonds){
+  var at=cs.slice(),B=bonds.slice();
+  hs.forEach(function(h){var p=H(cs[h[0]],h[1],h[2]);at.push(p);B.push([h[0],at.length-1,1])});
+  return{at:at,B:B};
+}
+var CC=function(x,y,t){return{x:x,y:y,t:t||"C"}};
+var MOL=[
+ mk([CC(-45,0),CC(45,0)],[[0,180],[0,120],[0,240],[1,0],[1,60],[1,300]],[[0,1,1]]),
+ mk([CC(-38,0),CC(38,0)],[[0,130],[0,230],[1,50],[1,310]],[[0,1,2]]),
+ mk([CC(-38,0),CC(38,0)],[[0,180,56],[1,0,56]],[[0,1,3]]),
+ mk([CC(-38,12),CC(38,12),CC(-80,-48,"M"),CC(80,-48,"M")],[[0,125],[1,55]],[[0,1,2],[0,2,1],[1,3,1]]),
+ mk([CC(-38,12),CC(38,12),CC(-80,-48,"M"),CC(80,72,"M")],[[0,125],[1,305]],[[0,1,2],[0,2,1],[1,3,1]])
+];
+function draw(m,svg){
+  var s="",R={C:19,H:12,M:27};
+  m.B.forEach(function(b){
+    var a=m.at[b[0]],c=m.at[b[1]],dx=c.x-a.x,dy=c.y-a.y,L=Math.sqrt(dx*dx+dy*dy),nx=-dy/L,ny=dx/L;
+    var offs=b[2]==1?[0]:b[2]==2?[-4.5,4.5]:[-6,0,6];
+    offs.forEach(function(o){s+='<line x1="'+(a.x+nx*o)+'" y1="'+(a.y+ny*o)+'" x2="'+(c.x+nx*o)+'" y2="'+(c.y+ny*o)+'" stroke="#f5ead8" stroke-width="3" stroke-linecap="round"/>'});
+  });
+  m.at.forEach(function(p){
+    var h=p.t=="H",lab=p.t=="M"?"CH₃":p.t;
+    s+='<circle cx="'+p.x+'" cy="'+p.y+'" r="'+R[p.t]+'" fill="'+(h?"#ffc24f":"#f5ead8")+'"/><text x="'+p.x+'" y="'+(p.y+5)+'" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="'+(h?13:p.t=="M"?15:17)+'" fill="#1f3b60">'+lab+'</text>';
+  });
+  svg.innerHTML=s;
+}
+var nav=document.getElementById("nav"),card=document.getElementById("card");
+function show(i){
+  var c=C[i];
+  Array.prototype.forEach.call(nav.children,function(b,j){b.setAttribute("aria-pressed",j===i?"true":"false")});
+  var h='<div class="top"><div><h3>'+c.n+'</h3><span class="tag">'+c.t.replace(" • "," · ")+'</span><div class="chips"><span>'+c.f+'</span><span>'+c.s+'</span></div></div><svg id="mol" viewBox="-130 -90 260 180" role="img" aria-label="Ball-and-stick model of '+c.n+'"></svg></div><div class="body">';
+  h+='<h4>Names</h4><p style="margin:0">IUPAC: '+c.iu+'</p>';
+  if(c.x)h+='<h4>Structure</h4><p style="margin:0">'+c.x+'</p>';
+  h+='<h4>Physical data</h4><dl>';
+  c.p.forEach(function(r){h+='<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>'});
+  h+='</dl><h4>Chemical properties</h4><dl><dt>Flammability</dt><dd>'+c.fl+'</dd><dt>Reactivity</dt><dd>'+c.re+'</dd><dt>Smoke</dt><dd>'+c.sm+'</dd></dl>';
+  h+='<h4>Real-world uses</h4><ul>'+c.u.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul>';
+  h+='<div class="link"><b>Structure and properties</b>'+c.k+'</div></div>';
+  card.innerHTML=h;
+  draw(MOL[i],document.getElementById("mol"));
+}
+C.forEach(function(c,i){var b=document.createElement("button");b.textContent=c.n;b.onclick=function(){show(i)};nav.appendChild(b)});
+show(0);
+draw(MOL[1],document.getElementById("fl"));draw(MOL[2],document.getElementById("fr"));
+</script>
+</body>
+</html>
